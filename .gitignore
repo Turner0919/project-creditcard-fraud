@@ -1,0 +1,26 @@
+# Môi trường ảo & cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+
+# Dữ liệu & file mô hình nặng (giữ lại thư mục rỗng nếu có .gitkeep)
+data/*
+!data/.gitkeep
+models/
+*.csv
+*.parquet
+*.zip
+*.joblib
+*.pkl
+*.h5
+*.pt
+
+# File sinh ra trong quá trình chạy (tùy chọn: bỏ comment nếu không muốn giữ ảnh/log)
+# results/*.png
+# results/*.csv
+
+# Bí mật / API key
+kaggle.json
+.env
