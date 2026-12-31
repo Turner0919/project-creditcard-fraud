@@ -91,6 +91,8 @@ project-creditcard-fraud/
 │   ├── preprocess.py          scaler và 4 cách cân bằng lớp         <span class="done">xong</span>
 │   ├── model.py               5 mô hình                             <span class="part">tham số mặc định</span>
 │   ├── train.py               train và ghi kết quả                  <span class="done">xong</span>
+│   ├── cv_table.py            5-fold CV cho 5 mô hình x 4 cách            <span class="done">xong</span>
+│   ├── tune.py                tìm tham số bằng CV trên Train          <span class="done">xong</span>
 │   ├── evaluate.py            chỉ số, CV, threshold                 <span class="done">xong</span>
 │   ├── plots.py               hình cho báo cáo                      <span class="todo">chưa làm</span>
 │   └── final_test.py          đánh giá Test một lần                 <span class="todo">chưa làm, để cuối</span>
@@ -120,10 +122,10 @@ flowchart LR
 <tr><td>Logistic Regression</td><td>0,746</td><td>0,088</td><td>0,106</td><td><b>0,784</b></td></tr>
 <tr><td>Decision Tree</td><td><b>0,853</b></td><td>0,050</td><td>0,144</td><td>0,789</td></tr>
 <tr><td>Random Forest</td><td>0,868</td><td>0,082</td><td><b>0,889</b></td><td>0,874</td></tr>
-<tr><td>XGBoost</td><td>0,784</td><td>0,080</td><td>0,831</td><td><b>0,879</b></td></tr>
+<tr><td>XGBoost</td><td><b>0,899</b></td><td>0,080</td><td>0,831</td><td>0,879</td></tr>
 <tr><td>LightGBM</td><td><b>0,894</b></td><td>0,086</td><td>0,713</td><td>0,881</td></tr>
 </table>
-<p>Chỉ có 71 ca gian lận ở Validation, nên chênh nhau vài phần trăm chưa đủ để kết luận mô hình nào hơn. Cần 5-fold CV trước khi chốt. Đây chưa phải số Test.</p>
+<p>Chỉ có 71 ca gian lận ở Validation, nên chênh nhau vài phần trăm chưa đủ để kết luận mô hình nào hơn. CV 3 cách chia x 5 fold trên Train cho XGBoost, Random Forest và LightGBM ngang nhau (F1 khoảng 0,85). Đây chưa phải số Test.</p>
 
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";

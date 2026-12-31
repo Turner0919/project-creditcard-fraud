@@ -31,7 +31,7 @@ def _fraud_target(y, ratio: float) -> dict:
     return {1: int(ratio * len(y))}
 
 
-def build_samplers(strategy: str, seed: int) -> list:
+def build_samplers(strategy: str, seed: int, ratio: float = HYBRID_FRAUD_RATIO) -> list:
     if strategy == "none":
         return []
     if strategy == "under":
@@ -39,7 +39,6 @@ def build_samplers(strategy: str, seed: int) -> list:
     if strategy == "smote":
         return [("smote", SMOTE(random_state=seed))]
     if strategy == "hybrid":
-        ratio = HYBRID_FRAUD_RATIO
         return [
             ("smote", SMOTE(sampling_strategy=partial(_fraud_target, ratio=ratio), random_state=seed)),
             ("under", RandomUnderSampler(sampling_strategy=ratio / (1 - ratio), random_state=seed)),

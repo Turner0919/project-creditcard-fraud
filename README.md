@@ -51,6 +51,20 @@ Lệnh này train 5 mô hình x 4 cách xử lý mất cân bằng (khoảng 3 p
 
 Tùy chọn: `--strategy none|under|smote|hybrid` để chạy một cách (ghi ra file có thêm đuôi, ví dụ `val_table_none.csv`); `--cv` để thêm 5-fold CV và chỉnh threshold (chậm hơn nhiều).
 
+Bảng CV trên Train của 5 mô hình x 4 cách xử lý, 3 cách chia x 5 fold (khoảng 30 phút), ghi `results/cv_table.csv` và điểm từng fold ở `results/cv_folds.csv`:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.cv_table
+```
+
+Tìm tham số và tỷ lệ hybrid bằng 5-fold CV trên Train (chạy lâu, gần 50 phút trên laptop i5-11400H):
+
+```powershell
+.\.venv\Scripts\python.exe -m src.tune
+```
+
+Kết quả ở `results/tune_results.csv` (mọi bộ đã thử) và `results/best_params.json` (bộ tốt nhất mỗi mô hình).
+
 ## 4. Chạy notebook trong Antigravity
 
 1. **File → Open Folder**, chọn đúng thư mục `project-creditcard-fraud`.
@@ -65,7 +79,8 @@ Nếu không thấy `.venv`: `Ctrl+Shift+P` → **Python: Select Interpreter** �
 
 - Bỏ dòng trùng hoàn toàn, rồi chia stratified Train/Validation/Test = 70/15/15, seed 42.
 - Scaler và sampler nằm trong Pipeline của imblearn: chỉ fit trên Train, Validation giữ nguyên phân phối.
-- **Test chưa được dùng.** Chỉ đánh giá một lần, sau khi đã chốt mô hình và threshold.
+- 5 mô hình hiện tại chưa được chấm trên Test. Chỉ đánh giá một lần, sau khi đã chốt mô hình và threshold.
+- `base_score=0.5` (XGBoost) và `reg_lambda=1` (LightGBM) được đặt sau khi thấy mô hình lỗi trên CV và Validation, nên các mốc này không phải mặc định của thư viện.
 
 ## 6. Kết quả đầu tiên (F1 trên Validation, 71 gian lận, tham số gần mặc định)
 
@@ -74,10 +89,10 @@ Nếu không thấy `.venv`: `Ctrl+Shift+P` → **Python: Select Interpreter** �
 | Logistic Regression | 0,746 | 0,088 | 0,106 | **0,784** |
 | Decision Tree | **0,853** | 0,050 | 0,144 | 0,789 |
 | Random Forest | 0,868 | 0,082 | **0,889** | 0,874 |
-| XGBoost | 0,784 | 0,080 | 0,831 | **0,879** |
+| XGBoost | **0,899** | 0,080 | 0,831 | 0,879 |
 | LightGBM | **0,894** | 0,086 | 0,713 | 0,881 |
 
-Chênh lệch vài phần trăm chưa đủ để kết luận; cần 5-fold CV trước khi chốt.
+Chênh lệch vài phần trăm chưa đủ để kết luận. CV 3 cách chia x 5 fold trên Train (`results/cv_table.csv`): XGBoost (none), Random Forest (hybrid) và LightGBM (none) ngang nhau ở F1 khoảng 0,85; Decision Tree 0,82 và Logistic Regression 0,77 thấp hơn.
 
 `results/logreg_metrics.json` là số cũ trên Test (chia 80/20), không còn dùng để so sánh.
 

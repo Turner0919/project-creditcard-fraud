@@ -41,7 +41,7 @@
     {
       "model": "decision_tree",
       "strategy": "none",
-      "seconds": 5.2,
+      "seconds": 6.3,
       "train": {
         "threshold": 0.5,
         "precision": 0.9560439560439561,
@@ -76,7 +76,7 @@
     {
       "model": "random_forest",
       "strategy": "none",
-      "seconds": 35.2,
+      "seconds": 30.6,
       "train": {
         "threshold": 0.5,
         "precision": 1.0,
@@ -114,39 +114,39 @@
       "seconds": 2.5,
       "train": {
         "threshold": 0.5,
-        "precision": 0.990990990990991,
-        "recall": 0.9969788519637462,
-        "f1": 0.9939759036144579,
-        "pr_auc": 0.9907265777650114,
-        "roc_auc": 0.9979215808236295,
-        "accuracy": 0.9999798598243776,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "pr_auc": 1.0,
+        "roc_auc": 1.0,
+        "accuracy": 1.0,
         "confusion_matrix": {
-          "tn": 198274,
-          "fp": 3,
-          "fn": 1,
-          "tp": 330
+          "tn": 198277,
+          "fp": 0,
+          "fn": 0,
+          "tp": 331
         }
       },
       "val": {
         "threshold": 0.5,
-        "precision": 0.9074074074074074,
-        "recall": 0.6901408450704225,
-        "f1": 0.784,
-        "pr_auc": 0.7351657221919344,
-        "roc_auc": 0.9171471116285361,
-        "accuracy": 0.9993655865974295,
+        "precision": 1.0,
+        "recall": 0.8169014084507042,
+        "f1": 0.8992248062015504,
+        "pr_auc": 0.8537743441989236,
+        "roc_auc": 0.9810319268273925,
+        "accuracy": 0.9996945416950587,
         "confusion_matrix": {
-          "tn": 42483,
-          "fp": 5,
-          "fn": 22,
-          "tp": 49
+          "tn": 42488,
+          "fp": 0,
+          "fn": 13,
+          "tp": 58
         }
       }
     },
     {
       "model": "lightgbm",
       "strategy": "none",
-      "seconds": 1.3,
+      "seconds": 1.4,
       "train": {
         "threshold": 0.5,
         "precision": 1.0,
@@ -286,7 +286,7 @@
     {
       "model": "xgboost",
       "strategy": "under",
-      "seconds": 0.1,
+      "seconds": 0.2,
       "train": {
         "threshold": 0.5,
         "precision": 0.04756430521626671,
@@ -321,7 +321,7 @@
     {
       "model": "lightgbm",
       "strategy": "under",
-      "seconds": 0.1,
+      "seconds": 0.2,
       "train": {
         "threshold": 0.5,
         "precision": 0.05310444408791914,
@@ -391,7 +391,7 @@
     {
       "model": "decision_tree",
       "strategy": "smote",
-      "seconds": 11.0,
+      "seconds": 13.3,
       "train": {
         "threshold": 0.5,
         "precision": 0.08371966184892282,
@@ -426,7 +426,7 @@
     {
       "model": "random_forest",
       "strategy": "smote",
-      "seconds": 57.9,
+      "seconds": 54.9,
       "train": {
         "threshold": 0.5,
         "precision": 1.0,
@@ -461,7 +461,7 @@
     {
       "model": "xgboost",
       "strategy": "smote",
-      "seconds": 4.6,
+      "seconds": 3.7,
       "train": {
         "threshold": 0.5,
         "precision": 1.0,
@@ -496,7 +496,7 @@
     {
       "model": "lightgbm",
       "strategy": "smote",
-      "seconds": 4.1,
+      "seconds": 3.3,
       "train": {
         "threshold": 0.5,
         "precision": 0.714902807775378,
@@ -531,7 +531,7 @@
     {
       "model": "logreg",
       "strategy": "hybrid",
-      "seconds": 0.9,
+      "seconds": 0.7,
       "train": {
         "threshold": 0.5,
         "precision": 0.7424657534246575,
@@ -566,7 +566,7 @@
     {
       "model": "decision_tree",
       "strategy": "hybrid",
-      "seconds": 5.4,
+      "seconds": 6.2,
       "train": {
         "threshold": 0.5,
         "precision": 0.8773584905660378,
@@ -601,7 +601,7 @@
     {
       "model": "random_forest",
       "strategy": "hybrid",
-      "seconds": 30.7,
+      "seconds": 31.6,
       "train": {
         "threshold": 0.5,
         "precision": 1.0,
@@ -657,8 +657,8 @@
         "precision": 0.9508196721311475,
         "recall": 0.8169014084507042,
         "f1": 0.8787878787878788,
-        "pr_auc": 0.8442076524629469,
-        "roc_auc": 0.9748548720301473,
+        "pr_auc": 0.8478624583171028,
+        "roc_auc": 0.9769847194634574,
         "accuracy": 0.9996240513169953,
         "confusion_matrix": {
           "tn": 42485,
@@ -671,7 +671,7 @@
     {
       "model": "lightgbm",
       "strategy": "hybrid",
-      "seconds": 2.1,
+      "seconds": 2.4,
       "train": {
         "threshold": 0.5,
         "precision": 0.9969788519637462,
