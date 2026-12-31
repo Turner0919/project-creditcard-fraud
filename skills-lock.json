@@ -1,0 +1,45 @@
+{
+  "skills": {
+    "citation-management": {
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "computedHash": "3b3bb7b57f41f5e6fdab85f7f3081df0cceedf37b377e3125cd87c14552e8650",
+      "installMode": "copy",
+      "skillPath": "skills/citation-management/SKILL.md",
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github"
+    },
+    "developing-with-streamlit": {
+      "commit": "ff3aa42ba1aebcd1347c0a3d7fb06b1b75c99595",
+      "computedHash": "9cfc2dbcf8eb6b06636928f860da90c752b9975957709b1527c2dff56947dea8",
+      "installMode": "copy",
+      "skillPath": "developing-with-streamlit/SKILL.md",
+      "source": "streamlit/agent-skills",
+      "sourceType": "github"
+    },
+    "grammar-checker-vi": {
+      "commit": "1e01e7153fee364a90d7530def259923908bb6a7",
+      "computedHash": "f0344e455a32fe5625dc5dcc458af5a3c25d357810853a3cde188850691c7be9",
+      "installMode": "copy",
+      "skillPath": "skills/grammar-checker-vi/SKILL.md",
+      "source": "longhang2004/vietnamese-humanizer",
+      "sourceType": "github"
+    },
+    "style-guide-vi": {
+      "commit": "1e01e7153fee364a90d7530def259923908bb6a7",
+      "computedHash": "8aaf4737e35d1d36457f8c01bb71f5ceaa68a4b131579ec2b33fd7d33e394d70",
+      "installMode": "copy",
+      "skillPath": "skills/style-guide-vi/SKILL.md",
+      "source": "longhang2004/vietnamese-humanizer",
+      "sourceType": "github"
+    },
+    "translationese-cleaner-vi": {
+      "commit": "1e01e7153fee364a90d7530def259923908bb6a7",
+      "computedHash": "1b084b98c1752839ab9da1f1ae90e0e7d90f7c6126d9bf6c9cef33c4dc2c3cb7",
+      "installMode": "copy",
+      "skillPath": "skills/translationese-cleaner-vi/SKILL.md",
+      "source": "longhang2004/vietnamese-humanizer",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
