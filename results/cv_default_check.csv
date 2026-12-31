@@ -1,0 +1,5 @@
+model,strategy,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,pr_auc_mean,pr_auc_std,train_f1_mean
+xgboost_macdinh,none,0.5664,0.3759,0.4921,0.3175,0.5255,0.344,0.4712,0.3462,0.6582
+lightgbm_macdinh,none,0.1973,0.0919,0.4834,0.1313,0.2762,0.1142,0.4109,0.1636,0.4232
+xgboost_macdinh,hybrid,0.8446,0.038,0.8186,0.0474,0.8308,0.0382,0.8359,0.0447,0.9992
+lightgbm_macdinh,hybrid,0.8491,0.0463,0.8196,0.0408,0.8329,0.0308,0.8402,0.0456,0.9996

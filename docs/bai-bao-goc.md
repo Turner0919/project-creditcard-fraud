@@ -28,7 +28,7 @@ I. Popova và H. A. A. Gardi, "Credit Card Fraud Detection," arXiv:2509.15044, 2
 
 ## 5. Giới hạn
 Phần này là nhận xét của nhóm, không phải tác giả tự nêu:
-- Chọn tỷ lệ hybrid theo kết quả trên tập test. Nhóm sẽ chọn bằng CV trên Train (chưa làm, đang cố định 2%).
+- Chọn tỷ lệ hybrid theo kết quả trên tập test. Nhóm chọn bằng CV trên Train: đã thử 1%, 2%, 5% (`src/tune.py`) nhưng chưa chốt, các bảng mốc dùng 2%.
 - Không nêu siêu tham số của Random Forest và XGBoost.
 - Không báo cáo PR-AUC, không nêu việc bỏ dòng trùng.
 
