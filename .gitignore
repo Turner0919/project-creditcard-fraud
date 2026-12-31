@@ -24,7 +24,3 @@ models/
 # Bí mật / API key
 kaggle.json
 .env
-
-# Ngoại lệ: script tải dữ liệu và bảng kết quả được commit
-!data/download.py
-!results/*.csv
