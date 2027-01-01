@@ -57,6 +57,11 @@ def cross_validation_summary(model, X, y, seed: int = 42) -> dict:
 def best_f1_threshold(model, X, y, seed: int = 42) -> float:
     """Chọn threshold cho F1 cao nhất, chỉ dùng Train (dự đoán out-of-fold)."""
     y_prob = cross_val_predict(model, X, y, cv=_folds(seed), method="predict_proba")[:, 1]
-    precision, recall, thresholds = precision_recall_curve(y, y_prob)
+    return threshold_for_f1(y, y_prob)
+
+
+def threshold_for_f1(y_true, y_prob) -> float:
+    """Threshold cho F1 cao nhất trên đúng các dự đoán được đưa vào."""
+    precision, recall, thresholds = precision_recall_curve(y_true, y_prob)
     f1 = 2 * precision * recall / np.maximum(precision + recall, 1e-12)
     return float(thresholds[np.argmax(f1[:-1])])  # điểm cuối không có threshold
