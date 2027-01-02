@@ -1,0 +1,91 @@
+{
+  "final_model": "random_forest",
+  "seed": 42,
+  "threshold_seeds": [
+    42,
+    43,
+    44
+  ],
+  "train_rows": 198608,
+  "train_frauds": 331,
+  "models": {
+    "logreg": {
+      "strategy": "hybrid",
+      "ratio": 0.02,
+      "params": {
+        "C": 1
+      },
+      "thresholds_by_seed": [
+        0.7698,
+        0.8652,
+        0.7953
+      ],
+      "threshold": 0.7952545810878268
+    },
+    "decision_tree": {
+      "strategy": "none",
+      "ratio": null,
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 1
+      },
+      "thresholds_by_seed": [
+        0.5,
+        0.3333,
+        0.6429
+      ],
+      "threshold": 0.5
+    },
+    "random_forest": {
+      "strategy": "hybrid",
+      "ratio": 0.02,
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "thresholds_by_seed": [
+        0.6,
+        0.54,
+        0.51
+      ],
+      "threshold": 0.54
+    },
+    "xgboost": {
+      "strategy": "hybrid",
+      "ratio": 0.02,
+      "params": {},
+      "thresholds_by_seed": [
+        0.8581,
+        0.6994,
+        0.7489
+      ],
+      "threshold": 0.7489293217658997
+    },
+    "lightgbm": {
+      "strategy": "hybrid",
+      "ratio": 0.02,
+      "params": {},
+      "thresholds_by_seed": [
+        0.7222,
+        0.9033,
+        0.791
+      ],
+      "threshold": 0.791010650946664
+    }
+  },
+  "machine": {
+    "cpu": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "threads": 12,
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "sklearn": "1.10.0",
+    "imblearn": "0.14.2",
+    "xgboost": "3.5.0",
+    "lightgbm": "4.7.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0"
+  }
+}

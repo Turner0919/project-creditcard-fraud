@@ -1,0 +1,6 @@
+model,train_s_mean,train_s_std,batch_us_per_row_mean,batch_us_per_row_std,single_ms_mean,single_ms_std
+logreg,1.367,0.145,0.673,0.044,11.28,0.999
+decision_tree,12.399,0.638,0.724,0.13,11.175,1.39
+random_forest,65.18,4.576,6.447,1.109,51.387,4.304
+xgboost,4.784,1.369,1.225,0.448,20.997,9.464
+lightgbm,4.828,1.262,3.794,0.566,19.259,4.777
