@@ -5,7 +5,7 @@ Chạy từ thư mục gốc, nên đóng bớt ứng dụng để số đo tố
 
 - Tham số và cách cân bằng lớp lấy từ results/best_params.json (bước 4).
 - Ngưỡng: mỗi cách chia 5 fold trên Train cho một ngưỡng F1 tốt nhất, lấy trung vị của 3 cách chia.
-- Mô hình cuối: Random Forest, vì ngưỡng của nó ít thay đổi nhất giữa các lần chia.
+- Mô hình cuối: LightGBM, vì train và dự đoán nhanh hơn Random Forest, F1 trên CV và Validation ngang nhau.
 - Mô hình cuối chỉ train trên Train. Validation chỉ để xem lại, không dùng để đổi gì.
 
 Ghi ra: results/final_config.json (những gì đã chốt), results/final_val.csv, results/speed.csv
@@ -28,7 +28,7 @@ from src.data import ROOT, SEED, get_train_val_test_split, load_dataset
 from src.evaluate import best_f1_threshold, evaluate
 from src.model import build_models, build_pipeline
 
-FINAL_MODEL = "random_forest"
+FINAL_MODEL = "lightgbm"
 THRESHOLD_SEEDS = [42, 43, 44]
 REPEATS = 5  # số lần đo tốc độ
 SINGLE_ROWS = 20  # số giao dịch chấm lẻ từng cái ở mỗi lần đo

@@ -1,5 +1,5 @@
 {
-  "final_model": "random_forest",
+  "final_model": "lightgbm",
   "seed": 42,
   "threshold_seeds": [
     42,
